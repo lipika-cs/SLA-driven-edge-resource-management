@@ -1,0 +1,12 @@
+run_id,D,Da,mode,a,rep
+c01,10,10,auto,12,1
+c02,30,30,auto,12,2
+c03,0,0,baseline,3,1
+c04,10,10,auto,12,2
+c05,2,2,auto,12,1
+c06,1,1,auto,12,1
+c07,1,1,auto,12,2
+c08,30,30,auto,12,1
+c09,2,2,auto,12,2
+c10,5,5,auto,12,2
+c11,5,5,auto,12,1

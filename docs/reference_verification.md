@@ -1,0 +1,30 @@
+# Reference verification, round 4 (Crossref REST API via api.crossref.org/works/<DOI>, 9 Dec 2026)
+- R10: Sedlak, Raith, Morichetta, Casamayor Pujol, Dustdar, "Multi-Dimensional Autoscaling of Stream Processing Services on Edge Devices," IEEE TSC 19(5):3510-3523, 2026. CONFIRMED.
+- R14: Bilen, Özdem, "A Federated Reinforcement Learning Framework for Multi-Tenant Resource Allocation in Edge Computing Environments," J. Network and Systems Management 34(4):106, 2026. CONFIRMED.
+- R11: Tong, Meng, Song, Pan, Yu, "SynScale: Spatiotemporal Collaborative Autoscaling for Microservices in Edge-Clouds," IEEE TSC 19(3):2520-2533, 2026. CONFIRMED (full title and authors now complete).
+- R12: Liatsas, Kibalya, Antonopoulos, "Counterfactual Autoscaling for Resource-Efficient Service Orchestration in the Cloud-Edge Continuum," IEEE TNSM 23:7380-7394, 2026. CONFIRMED.
+- R13: Santos, Bernardino, Correia, "SLA Compliance in TOSCA-Based Multi-Access Edge Computing Deployments," IEEE TCC 14(3):2111-2124, 2026. CONFIRMED.
+- R16: Li, Wang, He, Zhang, Hawbani, Huang, Zhao, "Enhancing SLA-DTNA for Intelligence Resource Reservation in Edge-Cloud-End Collaborative," IEEE TSC 18(6):3750-3765, 2025. Title as registered at Crossref (it ends at "Collaborative"); authors and pages CONFIRMED.
+- R2: Shi, Yi, Chen, Yang, Zhu, Cai, "Joint Online Optimization of Data Sampling Rate and Preprocessing Mode for Edge-Cloud Collaboration-Enabled Industrial IoT," IEEE IoT J. 9(17):16402-16417, 2022. CONFIRMED.
+- DeSVi: Emeakaroha, Netto, Calheiros, Brandic, Buyya, De Rose, FGCS 28(7):1017-1029, 2012. CONFIRMED (De Rose is sixth author).
+- CASViD: Emeakaroha, Ferreto, Netto, Brandic, De Rose, COMPSAC 2012, pp. 499-508. CONFIRMED.
+- AdaMC: B. Fodor, B. Sonkoly, "Adaptive Monitoring for Cloud-Native Microservices," NOMS 2025 (IEEE). Authors, title, venue CONFIRMED on the authors' institutional repository (real.mtak.hu/225526); DOI and pages NOT shown there.
+- R1 CORRECTED: first author is V. N. Moothedath (was "S. Moothedath").
+- R3 Huang & Pierre, IEEE TCC 12(4):1449-1462, 2024: CONFIRMED.
+- R4 CORRECTED: authors S. Ilager, J. Fahringer, A. Tundo, I. Brandic (was "T. Fahringer, et al.").
+- R5 CORRECTED: year 2026 per Crossref (was 2025).
+- R6 Costa et al., Computer Networks 215:109189, 2022: CONFIRMED; author initials updated (J. Bachiega Jr., L. R. Carvalho, M. Rosa).
+- R7 Usman et al., IEEE Access 10:86904-86919, 2022: CONFIRMED.
+- R8 Giannakopoulos et al., EURASIP JWCN 2025:38: CONFIRMED.
+- R9 CORRECTED: authors G. Quattrocchi, E. Incerto, R. Pinciroli, C. Trubiani, L. Baresi (was "L. Quattrocchi et al.").
+- R15 Cohen, Chiasserini, Giaccone, Scalosub, IEEE/ACM ToN 31(6):3096-3111, 2023: CONFIRMED (institutional repository and IEEE Xplore record).
+- R17 Yuan & Liao, Electronics 13(2):285, 2024: CONFIRMED.
+- R20 Chen, Wu, Chen, Liu, Zhang, Bennis, Liu, Ji, IEEE JSAC 40(1):243-258, 2022: CONFIRMED (dblp, NSF PAR); full title now "... Edge Computing Systems"; DOI not retrieved, so none is printed.
+- R21 CORRECTED: title "On the impact of stale information on distributed online load balancing protocols for edge computing"; fourth author G. Proietti Mattia added.
+- R22 CORRECTED: year of the print issue 55(3) is 2023 (online 2022).
+- R23 Moens et al., IEEE TNSM 23:1970-1988, 2026: CONFIRMED.
+- Zero+ Song et al. (12 authors), IEEE/ACM ToN 32(4):3499-3514, 2024: CONFIRMED.
+- Fadda, Plebani, Vitali, IEEE TSC 14(6):1849-1863, 2021: CONFIRMED.
+- Marouf, Ngo, Rivalan, Siccardi, Lombardo, IEEE CloudCom 2025, pp. 1-7: CONFIRMED.
+- R18, R19: not cited in the manuscript; not printed.
+Web pages (W1 Kubernetes HPA docs, W2 KEDA docs) are documentation links with access dates, not checked against Crossref.

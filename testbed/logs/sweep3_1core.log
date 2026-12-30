@@ -1,0 +1,18 @@
+online cpus: 1
+rps 20 P95 46.0 fail 0.0
+rps 40 P95 131.4 fail 0.0
+rps 60 P95 639.3 fail 0.0
+{'saturation_rps': 40, 'sla_ms': 89, 'p95_at_half_ms': np.float64(44.3), 'tau0_ms': np.float64(23.2), 'fixed_replicas': 2, 'base_frac': 0.5, 'peak_frac': 0.9, 'steps': [(20, np.float64(45.979999999999976), np.float64(0.0), np.float64(23.213972055888224)), (40, np.float64(131.35999999999999), np.float64(0.0), np.float64(45.98925449871466)), (60, np.float64(639.3), np.float64(0.0), np.float64(265.57423273657287))], 'date_utc': '2026-12-09T13:55:20Z'}
+13:55:21 {'run_id': 'c01', 'D': '10', 'Da': '10', 'mode': 'auto', 'a': '12', 'rep': '1'}
+14:02:34 {'run_id': 'c02', 'D': '30', 'Da': '30', 'mode': 'auto', 'a': '12', 'rep': '2'}
+14:09:47 {'run_id': 'c03', 'D': '0', 'Da': '0', 'mode': 'baseline', 'a': '3', 'rep': '1'}
+14:16:56 {'run_id': 'c04', 'D': '10', 'Da': '10', 'mode': 'auto', 'a': '12', 'rep': '2'}
+14:24:09 {'run_id': 'c05', 'D': '2', 'Da': '2', 'mode': 'auto', 'a': '12', 'rep': '1'}
+14:31:21 {'run_id': 'c06', 'D': '1', 'Da': '1', 'mode': 'auto', 'a': '12', 'rep': '1'}
+14:38:33 {'run_id': 'c07', 'D': '1', 'Da': '1', 'mode': 'auto', 'a': '12', 'rep': '2'}
+14:45:45 {'run_id': 'c08', 'D': '30', 'Da': '30', 'mode': 'auto', 'a': '12', 'rep': '1'}
+14:52:56 {'run_id': 'c09', 'D': '2', 'Da': '2', 'mode': 'auto', 'a': '12', 'rep': '2'}
+15:00:06 {'run_id': 'c10', 'D': '5', 'Da': '5', 'mode': 'auto', 'a': '12', 'rep': '2'}
+15:07:18 {'run_id': 'c11', 'D': '5', 'Da': '5', 'mode': 'auto', 'a': '12', 'rep': '1'}
+sweep complete
+E05 done; online cpus: 2

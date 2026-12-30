@@ -1,0 +1,18 @@
+1-core node (cpus seen: [np.int64(1)]): saturation 40 rps, SLA 89 ms; runs 11; max steal 0.014
+      viol     sd      p95    mon   pods  n
+D                                          
+1   58.333  2.357  641.347  0.229  5.393  2
+2   40.000  0.000  158.552  0.075  4.960  2
+5   31.667  2.357  124.545  0.023  4.383  2
+10  36.667  4.714  136.120  0.009  3.900  2
+30  40.000  0.000  154.645  0.003  3.000  2
+no monitoring: violation 13.3%, P95 73 ms
+  1 s minus 5 s: +26.7 pts (95% CI +23.3 to +30.0), 2 vs 2 runs
+  2 s minus 5 s: +8.3 pts (95% CI +6.7 to +10.0), 2 vs 2 runs
+  10 s minus 5 s: +5.0 pts (95% CI +0.0 to +10.0), 2 vs 2 runs
+  30 s minus 5 s: +8.3 pts (95% CI +6.7 to +10.0), 2 vs 2 runs
+Eq. (1) with the 2-core speed factor 1.19, predicting 1-core monitoring CPU: R2 0.971, MAE 0.0078, RMSE 0.0144, median rel 8.3%, max rel 14.6%
+headroom on 1 core: tau0 23.2 ms, a_p 0.48, background 0.09 -> h = 0.17 core
+  kappa 0.25: rule D = 5, regret 0.0 pts
+  kappa 0.35: rule D = 5, regret 0.0 pts
+  kappa 0.5: rule D = 2, regret 8.3 pts

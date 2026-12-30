@@ -1,0 +1,62 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: fe, namespace: tb}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: fe}}
+  template:
+    metadata: {labels: {app: fe}}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+      - name: fe
+        image: docker.io/rancher/mirrored-library-busybox:1.36.1
+        imagePullPolicy: Never
+        command: ["chroot", "/host", "/usr/local/bin/python3", "TESTBED_DIR/svc.py"]
+        env: [{name: WORK_MS, value: "4"}, {name: NEXT, value: "MID"}]
+        resources: {requests: {cpu: 50m}, limits: {cpu: 250m}}
+        readinessProbe: {tcpSocket: {port: 8080}, periodSeconds: 1}
+        volumeMounts: [{name: host, mountPath: /host, readOnly: true}]
+      volumes: [{name: host, hostPath: {path: /}}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: mid, namespace: tb}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: mid}}
+  template:
+    metadata: {labels: {app: mid}}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+      - name: mid
+        image: docker.io/rancher/mirrored-library-busybox:1.36.1
+        imagePullPolicy: Never
+        command: ["chroot", "/host", "/usr/local/bin/python3", "TESTBED_DIR/svc.py"]
+        env: [{name: WORK_MS, value: "3"}, {name: NEXT, value: "BE"}]
+        resources: {requests: {cpu: 50m}, limits: {cpu: 250m}}
+        readinessProbe: {tcpSocket: {port: 8080}, periodSeconds: 1}
+        volumeMounts: [{name: host, mountPath: /host, readOnly: true}]
+      volumes: [{name: host, hostPath: {path: /}}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: be, namespace: tb}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: be}}
+  template:
+    metadata: {labels: {app: be}}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+      - name: be
+        image: docker.io/rancher/mirrored-library-busybox:1.36.1
+        imagePullPolicy: Never
+        command: ["chroot", "/host", "/usr/local/bin/python3", "TESTBED_DIR/svc.py"]
+        env: [{name: WORK_MS, value: "3"}, {name: NEXT, value: ""}]
+        resources: {requests: {cpu: 50m}, limits: {cpu: 250m}}
+        readinessProbe: {tcpSocket: {port: 8080}, periodSeconds: 1}
+        volumeMounts: [{name: host, mountPath: /host, readOnly: true}]
+      volumes: [{name: host, hostPath: {path: /}}]

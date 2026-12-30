@@ -1,0 +1,78 @@
+== forecast: 60 headroom configs; best common violation 6.8%
+U5 share by a: {3: 0.0, 12: 0.0, 48: 0.35}
+c1                 2.73
+c2                 1.35
+c5                 1.95
+c10                4.23
+p1_5              -0.08
+p1_10             -0.44
+p2_10              0.16
+rule_common0.25    1.05
+rule_common0.35    1.32
+rule_common0.5     1.70
+rule_split0.25     0.68
+rule_split0.35     1.07
+rule_split0.5      1.48
+regret against the best EVALUATED pair (common or split):
+c1_vsbestpair                 3.52
+c2_vsbestpair                 2.14
+c5_vsbestpair                 2.74
+c10_vsbestpair                5.02
+p1_5_vsbestpair               0.71
+p1_10_vsbestpair              0.36
+p2_10_vsbestpair              0.95
+rule_common0.25_vsbestpair    1.84
+rule_common0.35_vsbestpair    2.11
+rule_common0.5_vsbestpair     2.49
+rule_split0.25_vsbestpair     1.47
+rule_split0.35_vsbestpair     1.86
+rule_split0.5_vsbestpair      2.27
+best evaluated choice is a split pair in 62 % of configs; gap 0.79 pts
+by a:
+      c1    c2    c5   c10  p1_5  p1_10  p2_10  rule_common0.25  rule_common0.35  rule_common0.5  rule_split0.25  rule_split0.35  rule_split0.5
+a                                                                                                                                              
+3   0.49  1.06  2.37  4.84  0.09   0.08   0.71             0.57             0.49            0.49            0.45            0.49           0.49
+12  1.33  1.02  2.02  4.42 -0.06  -0.33   0.33             0.97             1.12            1.12            0.87            0.91           1.00
+48  6.37  1.98  1.45  3.43 -0.26  -1.05  -0.57             1.61             2.34            3.49            0.72            1.79           2.95
+kappa 0.25: split - common rule -0.37 [-0.74,-0.06] n=60; split - fixed 5 s -1.27 [-1.86,-0.63]; picks {'1/1': 38, '1/2': 10, '1/5': 6, '1/10': 2, '1/60': 2, '1/15': 2}
+kappa 0.35: split - common rule -0.25 [-0.49,-0.06] n=60; split - fixed 5 s -0.88 [-1.59,-0.13]; picks {'1/1': 44, '1/2': 10, '1/5': 2, '1/15': 2, '1/10': 2}
+kappa 0.5: split - common rule -0.22 [-0.42,-0.05] n=60; split - fixed 5 s -0.46 [-1.29,+0.47]; picks {'1/1': 50, '1/2': 6, '1/10': 2, '1/5': 2}
+== reactive: 60 headroom configs; best common violation 8.3%
+U5 share by a: {3: 0.15, 12: 0.65, 48: 0.8}
+c1                 30.19
+c2                  4.68
+c5                  1.22
+c10                 4.73
+p1_5                2.00
+p1_10               0.02
+p2_10              -0.41
+rule_common0.25     1.08
+rule_common0.35     1.28
+rule_common0.5      2.47
+rule_split0.25     -0.09
+rule_split0.35      1.38
+rule_split0.5       2.73
+regret against the best EVALUATED pair (common or split):
+c1_vsbestpair                 31.61
+c2_vsbestpair                  6.10
+c5_vsbestpair                  2.64
+c10_vsbestpair                 6.15
+p1_5_vsbestpair                3.42
+p1_10_vsbestpair               1.44
+p2_10_vsbestpair               1.01
+rule_common0.25_vsbestpair     2.49
+rule_common0.35_vsbestpair     2.70
+rule_common0.5_vsbestpair      3.89
+rule_split0.25_vsbestpair      1.33
+rule_split0.35_vsbestpair      2.80
+rule_split0.5_vsbestpair       4.15
+best evaluated choice is a split pair in 77 % of configs; gap 1.42 pts
+by a:
+       c1     c2    c5   c10  p1_5  p1_10  p2_10  rule_common0.25  rule_common0.35  rule_common0.5  rule_split0.25  rule_split0.35  rule_split0.5
+a                                                                                                                                                
+3    1.86   0.90  1.82  6.00 -0.09  -0.49   0.16             1.03             1.21            1.21            0.93            1.02           1.04
+12  10.80   1.81  1.07  4.88  0.03  -0.74  -0.40             1.26             2.09            3.12           -0.05            2.40           3.93
+48  77.91  11.34  0.76  3.31  6.07   1.29  -0.98             0.94             0.53            3.07           -1.13            0.72           3.23
+kappa 0.25: split - common rule -1.16 [-1.78,-0.57] n=60; split - fixed 5 s -1.30 [-2.00,-0.62]; picks {'1/1': 14, '1/5': 14, '1/2': 8, '1/10': 8, '1/15': 6, '1/30': 4}
+kappa 0.35: split - common rule +0.10 [-0.64,+0.86] n=60; split - fixed 5 s +0.16 [-0.88,+1.23]; picks {'1/1': 20, '1/5': 14, '1/2': 8, '1/10': 8, '1/15': 4, '1/30': 2}
+kappa 0.5: split - common rule +0.26 [-0.86,+1.39] n=60; split - fixed 5 s +1.51 [+0.23,+2.84]; picks {'1/1': 22, '1/2': 14, '1/5': 12, '1/10': 8, '1/60': 2, '1/30': 2}

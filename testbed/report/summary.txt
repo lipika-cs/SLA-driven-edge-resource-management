@@ -1,0 +1,60 @@
+SLA 59 ms (P95 per 10 s window); saturation 60 rps; peak 0.9, base 0.5.
+runs: 20 with monitoring, 2 without; max steal 0.016
+
+T04 by condition (violation rate, P95 ms, monitoring cores, analytics cores, app cores, mean pods):
+        viol      p95    mon    ana    app   pods  n
+a  D                                                
+12 1   0.233   55.405  0.223  0.145  0.512  6.500  2
+   2   0.317   86.240  0.082  0.042  0.526  6.190  2
+   5   0.333   64.075  0.023  0.008  0.519  6.042  2
+   10  0.267   55.600  0.010  0.003  0.517  5.967  2
+   30  0.350  112.195  0.003  0.001  0.517  5.050  2
+48 1   0.550   95.177  0.811  0.596  0.516  6.557  2
+   2   0.383   78.922  0.254  0.163  0.515  5.993  2
+   5   0.350   84.455  0.068  0.035  0.523  6.025  2
+   10  0.300   76.277  0.028  0.012  0.528  5.900  2
+   30  0.383   74.770  0.008  0.002  0.526  5.300  2
+no monitoring, 2 fixed replicas: violation 0.267, P95 51.4 ms, app cores 0.52
+a = 12: violation by D {1: 0.233, 2: 0.317, 5: 0.333, 10: 0.267, 30: 0.35}; best D = 1 s; U-shaped (5 pt): False
+  30 s minus 1 s: +0.117 (95% CI +0.000 to +0.217)
+a = 48: violation by D {1: 0.55, 2: 0.383, 5: 0.35, 10: 0.3, 30: 0.383}; best D = 10 s; U-shaped (5 pt): True
+  1 s minus 10 s: +0.250 (95% CI +0.133 to +0.367), burst-cycle bootstrap, 6 vs 6 cycles
+  30 s minus 10 s: +0.083 (95% CI -0.033 to +0.200)
+
+T05a bench model, unscaled: median error 13.7%, max 24.6%
+T05a bench model x one speed factor 1.19: median error 4.5%, max 37.1%
+T05a testbed refit with the HA/D^2 term: R2 0.997, median error 3.3%, max 9.6%
+T05a testbed refit WITHOUT the HA/D^2 term: R2 0.592, median error 20.2%, max 58.3%
+
+measured vs bench x k (cores):
+         mon  pred_bench_scaled
+a  D                           
+12 1   0.223              0.219
+   2   0.082              0.076
+   5   0.023              0.023
+   10  0.010              0.010
+   30  0.003              0.003
+48 1   0.811              0.808
+   2   0.254              0.265
+   5   0.068              0.078
+   10  0.028              0.034
+   30  0.008              0.010
+
+T05b headroom: C = 2.0, tau0 = 15.5 ms, l* = 59 ms, a_p = 0.73 cores (13.6 mcores/rps x 54 rps), background (k3s + load generator) = 0.11 -> h = 0.63 cores
+rule uses the bench model x speed factor fitted on rep 1 (1.24); scored on rep 2 (regret in points):
+ a  kappa  rule_D  best_D  regret  regret_1s  regret_5s
+12   0.25       2       1   13.33       0.00       3.33
+12   0.35       2       1   13.33       0.00       3.33
+12   0.50       1       1    0.00       0.00       3.33
+48   0.25       5      10   10.00      26.67      10.00
+48   0.35       5      10   10.00      26.67      10.00
+48   0.50       2      10   13.33      26.67      10.00
+
+scored on both reps:
+ a  kappa  rule_D  regret_both_reps
+12   0.25       2              8.33
+12   0.35       2              8.33
+12   0.50       1              0.00
+48   0.25       5              5.00
+48   0.35       5              5.00
+48   0.50       2              8.33

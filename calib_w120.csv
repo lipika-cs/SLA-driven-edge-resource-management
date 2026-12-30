@@ -1,0 +1,5 @@
+rep,card,interval_s,process,cpu_cores,peak_rss_kb,steal_frac,design
+1,4,1,node_exporter,0.00900,20024,0.0029,window
+1,4,1,cadvisor_synth,0.00608,23468,0.0029,window
+1,4,1,prometheus,0.03925,152580,0.0029,window
+1,4,1,analytics,0.34116,48400,0.0029,window
